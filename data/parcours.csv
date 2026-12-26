@@ -1,0 +1,107 @@
+user_id,parcours,statut
+TEST001,achat,anormal
+TEST002,visite -> inscription -> achat,complet
+U001,visite,incomplet
+U002,visite,incomplet
+U003,visite -> inscription -> achat,complet
+U004,visite -> inscription,incomplet
+U005,visite -> inscription -> achat,complet
+U006,visite -> inscription,incomplet
+U007,visite -> inscription -> achat,complet
+U008,visite,incomplet
+U009,visite,incomplet
+U010,visite -> inscription -> achat,complet
+U011,visite,incomplet
+U012,visite -> inscription,incomplet
+U013,visite,incomplet
+U014,visite -> inscription -> achat,complet
+U015,visite -> inscription -> achat,complet
+U016,visite -> inscription,incomplet
+U017,visite -> inscription,incomplet
+U018,visite,incomplet
+U019,visite -> inscription,incomplet
+U020,visite -> inscription -> achat,complet
+U021,visite -> inscription -> achat,complet
+U022,visite,incomplet
+U023,visite -> inscription -> achat,complet
+U024,visite,incomplet
+U025,visite,incomplet
+U026,visite -> inscription,incomplet
+U027,visite -> inscription -> achat,complet
+U028,visite -> inscription,incomplet
+U029,visite -> inscription,incomplet
+U030,visite,incomplet
+U031,visite -> inscription,incomplet
+U032,visite -> inscription,incomplet
+U033,visite -> inscription -> achat,complet
+U034,visite,incomplet
+U035,visite -> inscription,incomplet
+U036,visite -> inscription,incomplet
+U037,visite -> inscription,incomplet
+U038,visite,incomplet
+U039,visite -> inscription -> achat,complet
+U040,visite -> inscription,incomplet
+U041,visite -> inscription -> achat,complet
+U042,visite,incomplet
+U043,visite,incomplet
+U044,visite -> inscription -> achat,complet
+U045,visite -> inscription,incomplet
+U046,visite,incomplet
+U047,visite -> inscription -> achat,complet
+U048,visite,incomplet
+U049,visite -> inscription,incomplet
+U050,visite -> inscription,incomplet
+U051,visite -> inscription -> achat,complet
+U052,visite,incomplet
+U053,visite -> inscription -> achat,complet
+U054,visite -> inscription -> achat,complet
+U055,visite -> inscription,incomplet
+U056,visite -> inscription,incomplet
+U057,visite,incomplet
+U058,visite,incomplet
+U059,visite -> inscription -> achat,complet
+U060,visite,incomplet
+U061,visite,incomplet
+U062,visite,incomplet
+U063,visite,incomplet
+U064,visite,incomplet
+U065,visite -> inscription -> achat,complet
+U066,visite -> inscription,incomplet
+U067,visite,incomplet
+U068,visite,incomplet
+U069,visite -> inscription -> achat,complet
+U070,visite,incomplet
+U071,visite -> inscription -> achat,complet
+U072,visite -> inscription,incomplet
+U073,visite -> inscription,incomplet
+U074,visite -> inscription,incomplet
+U075,visite -> inscription -> achat,complet
+U076,visite -> inscription,incomplet
+U077,visite -> inscription,incomplet
+U078,visite -> inscription,incomplet
+U079,visite -> inscription,incomplet
+U080,visite -> inscription,incomplet
+U081,visite -> inscription,incomplet
+U082,visite -> inscription -> achat,complet
+U083,visite -> inscription,incomplet
+U084,visite,incomplet
+U085,visite -> inscription,incomplet
+U086,visite -> inscription,incomplet
+U087,visite -> inscription,incomplet
+U088,visite -> inscription,incomplet
+U089,visite,incomplet
+U090,visite,incomplet
+U091,visite -> inscription,incomplet
+U092,visite,incomplet
+U093,visite,incomplet
+U094,visite -> inscription,incomplet
+U095,visite -> inscription,incomplet
+U096,visite,incomplet
+U097,visite,incomplet
+U098,visite -> inscription -> achat,complet
+U099,visite,incomplet
+U100,visite -> inscription,incomplet
+U101,visite,incomplet
+U102,visite,incomplet
+U103,visite,incomplet
+U104,visite -> inscription -> achat,complet
