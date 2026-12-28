@@ -1,0 +1,12 @@
+Indicateur,Numerateur,Denominateur,Formule,Resultat
+Conversion Visite -> Inscription,61,96,(inscrits / visiteurs) * 100,63.54 %
+Conversion Inscription -> Achat,33,61,(acheteurs / inscrits) * 100,54.1 %
+Conversion globale Visite -> Achat,33,96,(acheteurs / visiteurs) * 100,34.38 %
+CPA First Touch - Facebook,500,7,cout / achats_first_touch,71.43 DH
+CPA Last Touch - Facebook,500,4,cout / achats_last_touch,125.0 DH
+CPA First Touch - Instagram,400,9,cout / achats_first_touch,44.44 DH
+CPA Last Touch - Instagram,400,9,cout / achats_last_touch,44.44 DH
+CPA First Touch - Google Ads,600,9,cout / achats_first_touch,66.67 DH
+CPA Last Touch - Google Ads,600,8,cout / achats_last_touch,75.0 DH
+CPA First Touch - Email,100,7,cout / achats_first_touch,14.29 DH
+CPA Last Touch - Email,100,11,cout / achats_last_touch,9.09 DH

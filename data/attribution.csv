@@ -1,0 +1,33 @@
+user_id,first_touch,last_touch
+TEST002,Facebook,Instagram
+U003,Instagram,Instagram
+U005,Instagram,Email
+U006,Email,Facebook
+U008,Google Ads,Instagram
+U013,Instagram,Email
+U014,Instagram,Google Ads
+U018,Instagram,Email
+U019,Google Ads,Instagram
+U021,Email,Email
+U024,Google Ads,Facebook
+U027,Instagram,Email
+U030,Facebook,Google Ads
+U031,Email,Instagram
+U035,Email,Facebook
+U036,Facebook,Google Ads
+U038,Google Ads,Google Ads
+U040,Email,Email
+U041,Facebook,Google Ads
+U045,Google Ads,Email
+U048,Facebook,Instagram
+U049,Instagram,Google Ads
+U050,Instagram,Google Ads
+U059,Instagram,Instagram
+U069,Email,Google Ads
+U070,Google Ads,Email
+U075,Facebook,Email
+U082,Facebook,Facebook
+U083,Google Ads,Email
+U085,Email,Instagram
+U087,Google Ads,Instagram
+U093,Google Ads,Email

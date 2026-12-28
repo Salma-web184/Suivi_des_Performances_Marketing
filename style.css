@@ -1,0 +1,80 @@
+.stApp {
+    background-color: #F4F7FB;
+}
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid #E2E8F0;
+}
+.header-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 18px 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+.header-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0;
+}
+.header-sub {
+    font-size: 13px;
+    color: #64748B;
+    margin-top: 4px;
+}
+.live-badge {
+    background-color: #F1F5F9;
+    color: #475569;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-left: 8px;
+}
+.kpi-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+.kpi-title {
+    font-size: 13px;
+    color: #64748B;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.kpi-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0F172A;
+}
+.badge-blue { background-color: #E0F2FE; color: #0369A1; padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; }
+.badge-green { background-color: #DCFCE7; color: #15803D; padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; }
+.badge-gray { background-color: #F1F5F9; color: #475569; padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; }
+.badge-red { background-color: #FEE2E2; color: #B91C1C; padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; }
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+div.stDownloadButton > button {
+    background-color: #2563EB;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    width: 100%;
+}
+div.stDownloadButton > button:hover {
+    background-color: #1D4ED8;
+    color: white;
+}
