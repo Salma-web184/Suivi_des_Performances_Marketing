@@ -31,6 +31,7 @@ Application Python permettant d'analyser les performances marketing à partir de
 
 ```bash
 python -m pip install -r requirements.txt
+```
 
 ## Exécution de l'analyse
 
