@@ -6,8 +6,8 @@ Application Python permettant d'analyser les performances marketing à partir de
 
 ## Équipe
 
-- Sanaa : traitement et analyse des données.
-- Salma : visualisation, dashboard interactif et reporting automatisé.
+- Sanaa AHHTTAB: traitement et analyse des données.
+- Salma BEN LAMGHAR: visualisation, dashboard interactif et reporting automatisé.
 
 ## Fonctionnalités analytiques
 
@@ -50,6 +50,13 @@ python -m streamlit run app.py
 python analytics/generate_data.py
 python main.py
 ```
+## Alertes par e-mail (mode aperçu par défaut)
+
+```bash
+python emails.py
+```
+- Par défaut, l'e-mail s'affiche uniquement dans le terminal (ENVOYER_EMAIL = False).
+- Pour l'envoyer réellement avec le rapport reports/rapport.xlsx en pièce jointe, passez ENVOYER_EMAIL = True dans emails.py et renseignez votre adresse Gmail ainsi qu'un mot de passe d'application Gmail.  
 
 ## Validation
 
@@ -60,4 +67,4 @@ python main.py
 
 ## Technologies
 
-Python, Pandas, Streamlit, Matplotlib, OpenPyXL, Git et GitHub.
+Python, Pandas, Streamlit, Matplotlib, OpenPyXL, smtplib, Git et GitHub.
